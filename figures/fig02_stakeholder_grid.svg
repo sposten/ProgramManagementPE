@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+      .sm { font-size: 10.5px; fill: #475569; }
+      .xs { font-size: 10px; fill: #64748b; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+
+  </defs>
+  <rect width="760" height="420" fill="#ffffff" rx="8"/>
+<text x="24" y="28" class="title">Power / Interest Stakeholder Grid (Example: Project Beacon)</text>
+<text x="24" y="45" class="sm">Plot every stakeholder by decision authority (Power) and day-to-day stake (Interest) to tailor communication effort.</text>
+<rect x="86" y="62" width="320" height="155" fill="#fffbeb" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="406" y="62" width="320" height="155" fill="#fef2f2" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="86" y="217" width="320" height="155" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="406" y="217" width="320" height="155" fill="#eff6ff" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="100" y="84" font-size="12" font-weight="700" fill="#d97706">KEEP SATISFIED</text>
+<text x="100" y="99" class="xs">Brief executive summaries; no surprises</text>
+<text x="420" y="84" font-size="12" font-weight="700" fill="#dc2626">MANAGE CLOSELY</text>
+<text x="420" y="99" class="xs">Active partnership, steering syncs &amp; early escalations</text>
+<text x="100" y="239" font-size="12" font-weight="700" fill="#475569">MONITOR (Low Effort)</text>
+<text x="100" y="254" class="xs">Newsletter or dashboard; watch for power shifts</text>
+<text x="420" y="239" font-size="12" font-weight="700" fill="#2563eb">KEEP INFORMED</text>
+<text x="420" y="254" class="xs">Demos, FAQs, training previews &amp; feedback channels</text>
+<line x1="86" y1="372" x2="86" y2="54" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="86" y1="372" x2="736" y2="372" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="26" y="217" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a" transform="rotate(-90 26 217)">POWER / INFLUENCE</text>
+<text x="72" y="86" text-anchor="end" class="xs" font-weight="700">HIGH</text>
+<text x="72" y="362" text-anchor="end" class="xs" font-weight="700">LOW</text>
+<text x="406" y="406" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">INTEREST IN PROGRAM OUTCOMES</text>
+<text x="104" y="390" class="xs" font-weight="700">LOW</text>
+<text x="708" y="390" text-anchor="end" class="xs" font-weight="700">HIGH</text>
+<circle cx="623.6" cy="105.4" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="613.6" y="109.4" text-anchor="end" font-size="10.5" font-weight="600" fill="#0f172a">Library Director (Sponsor)</text>
+<circle cx="521.2" cy="148.8" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="531.2" y="152.8" text-anchor="start" font-size="10.5" font-weight="600" fill="#0f172a">City CIO / IT Security</text>
+<circle cx="636.4" cy="186.0" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="626.4" y="190.0" text-anchor="end" font-size="10.5" font-weight="600" fill="#0f172a">Branch Managers (4)</text>
+<circle cx="239.6" cy="117.8" r="5.5" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+<text x="249.6" y="121.8" text-anchor="start" font-size="10.5" font-weight="600" fill="#0f172a">City Finance Director</text>
+<circle cx="290.8" cy="179.8" r="5.5" fill="#d97706" stroke="#ffffff" stroke-width="1.5"/>
+<text x="300.8" y="183.8" text-anchor="start" font-size="10.5" font-weight="600" fill="#0f172a">Municipal Procurement Legal</text>
+<circle cx="572.4" cy="260.4" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="582.4" y="264.4" text-anchor="start" font-size="10.5" font-weight="600" fill="#0f172a">Front-Desk Librarians</text>
+<circle cx="502.0" cy="313.1" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="512.0" y="317.1" text-anchor="start" font-size="10.5" font-weight="600" fill="#0f172a">Local Accessibility Group</text>
+<circle cx="649.2" cy="328.6" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="639.2" y="332.6" text-anchor="end" font-size="10.5" font-weight="600" fill="#0f172a">Frequent Patrons</text>
+<circle cx="239.6" cy="279.0" r="5.5" fill="#475569" stroke="#ffffff" stroke-width="1.5"/>
+<text x="249.6" y="283.0" text-anchor="start" font-size="10.5" font-weight="600" fill="#0f172a">Building Facilities Staff</text>
+<circle cx="278.0" cy="328.6" r="5.5" fill="#475569" stroke="#ffffff" stroke-width="1.5"/>
+<text x="288.0" y="332.6" text-anchor="start" font-size="10.5" font-weight="600" fill="#0f172a">Local Press (Pre-Launch)</text>
+</svg>

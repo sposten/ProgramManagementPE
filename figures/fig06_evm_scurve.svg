@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="425" viewBox="0 0 760 425" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+      .sm { font-size: 10.5px; fill: #475569; }
+      .xs { font-size: 10px; fill: #64748b; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+
+  </defs>
+  <rect width="760" height="425" fill="#ffffff" rx="8"/>
+<text x="24" y="28" class="title">Earned Value Management (EVM) S-Curve — Project Beacon (Month 4 Review)</text>
+<text x="24" y="45" class="sm">BAC = $480k. At Month 4: PV = $240k, EV = $210k, AC = $230k  &#8594;  SPI = 0.88, CPI = 0.91, Forecast EAC = $525.7k.</text>
+<line x1="82" y1="341.0" x2="542" y2="341.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="345.0" text-anchor="end" font-size="10.5" fill="#475569">$0k</text>
+<line x1="82" y1="301.7" x2="542" y2="301.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="305.7" text-anchor="end" font-size="10.5" fill="#475569">$80k</text>
+<line x1="82" y1="262.4" x2="542" y2="262.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="266.4" text-anchor="end" font-size="10.5" fill="#475569">$160k</text>
+<line x1="82" y1="223.1" x2="542" y2="223.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="227.1" text-anchor="end" font-size="10.5" fill="#475569">$240k</text>
+<line x1="82" y1="183.9" x2="542" y2="183.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="187.9" text-anchor="end" font-size="10.5" fill="#475569">$320k</text>
+<line x1="82" y1="144.6" x2="542" y2="144.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="148.6" text-anchor="end" font-size="10.5" fill="#475569">$400k</text>
+<line x1="82" y1="105.3" x2="542" y2="105.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="109.3" text-anchor="end" font-size="10.5" fill="#475569">$480k</text>
+<line x1="82" y1="66.0" x2="542" y2="66.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="70.0" text-anchor="end" font-size="10.5" fill="#475569">$560k</text>
+<line x1="82.0" y1="66" x2="82.0" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="82.0" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M0</text>
+<line x1="133.1" y1="66" x2="133.1" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="133.1" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M1</text>
+<line x1="184.2" y1="66" x2="184.2" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="184.2" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M2</text>
+<line x1="235.3" y1="66" x2="235.3" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="235.3" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M3</text>
+<line x1="286.4" y1="66" x2="286.4" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="286.4" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M4</text>
+<line x1="337.6" y1="66" x2="337.6" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="337.6" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M5</text>
+<line x1="388.7" y1="66" x2="388.7" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="388.7" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M6</text>
+<line x1="439.8" y1="66" x2="439.8" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="439.8" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M7</text>
+<line x1="490.9" y1="66" x2="490.9" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="490.9" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M8</text>
+<line x1="542.0" y1="66" x2="542.0" y2="341" stroke="#f1f5f9" stroke-width="1"/>
+<text x="542.0" y="359" text-anchor="middle" font-size="10.5" fill="#475569">M9</text>
+<line x1="82" y1="66" x2="82" y2="341" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="82" y1="341" x2="542" y2="341" stroke="#0f172a" stroke-width="1.6"/>
+<text x="312.0" y="379" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">PROGRAM TIMELINE (MONTHS)</text>
+<text x="22" y="203.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a" transform="rotate(-90 22 203.5)">CUMULATIVE COST ($K)</text>
+<line x1="286.4" y1="66" x2="286.4" y2="341" stroke="#475569" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="240.4" y="70" width="92" height="19" rx="4" fill="#0f172a"/>
+<text x="286.4" y="83" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">Status Date (M4)</text>
+<line x1="82" y1="105.3" x2="529.2" y2="105.3" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="90" y="100.3" font-size="10.5" font-weight="700" fill="#2563eb">BAC = $480k (Cost Baseline)</text>
+<polyline points="82.0,341.0 133.1,326.3 184.2,299.3 235.3,262.4 286.4,223.1 337.6,181.4 388.7,142.1 439.8,117.6 490.9,105.3" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+<polyline points="82.0,341.0 133.1,326.8 184.2,298.8 235.3,263.4 286.4,228.1" fill="none" stroke="#dc2626" stroke-width="2.6"/>
+<polyline points="82.0,341.0 133.1,326.3 184.2,300.7 235.3,268.3 286.4,237.9" fill="none" stroke="#16a34a" stroke-width="2.8"/>
+<polyline points="286.4,228.1 363.1,178.0 439.8,127.9 529.2,82.8" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="286.4" cy="223.1" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="286.4" cy="228.1" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="286.4" cy="237.9" r="4.5" fill="#16a34a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="490.9" cy="105.3" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="529.2" cy="82.8" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="523.2" y="72.8" text-anchor="end" font-size="10.5" font-weight="700" fill="#dc2626">EAC = $525.7k (M8.75)</text>
+<text x="294.4" y="219.1" font-size="10" font-weight="700" fill="#2563eb">PV $240k</text>
+<text x="294.4" y="232.1" font-size="10" font-weight="700" fill="#dc2626">AC $230k</text>
+<text x="294.4" y="248.9" font-size="10" font-weight="700" fill="#16a34a">EV $210k</text>
+<rect x="558" y="66" width="178" height="275" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="570" y="88" font-size="12" font-weight="700" fill="#0f172a">Month 4 Scorecard</text>
+<line x1="568" y1="96" x2="726" y2="96" stroke="#cbd5e1"/>
+<text x="570" y="114" font-size="10" font-weight="600" fill="#475569">SV = EV - PV</text>
+<text x="724" y="114" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">-$30,000</text>
+<text x="570" y="126" font-size="9.8" fill="#64748b">Behind schedule</text>
+<text x="570" y="146" font-size="10" font-weight="600" fill="#475569">CV = EV - AC</text>
+<text x="724" y="146" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">-$20,000</text>
+<text x="570" y="158" font-size="9.8" fill="#64748b">Over budget</text>
+<text x="570" y="178" font-size="10" font-weight="600" fill="#475569">SPI = EV / PV</text>
+<text x="724" y="178" text-anchor="end" font-size="11" font-weight="700" fill="#d97706">0.875 (0.88)</text>
+<text x="570" y="190" font-size="9.8" fill="#64748b">87.5% pace</text>
+<text x="570" y="210" font-size="10" font-weight="600" fill="#475569">CPI = EV / AC</text>
+<text x="724" y="210" text-anchor="end" font-size="11" font-weight="700" fill="#d97706">0.913 (0.91)</text>
+<text x="570" y="222" font-size="9.8" fill="#64748b">$0.91 value / $1</text>
+<text x="570" y="242" font-size="10" font-weight="600" fill="#475569">EAC = BAC / CPI</text>
+<text x="724" y="242" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">$525,714</text>
+<text x="570" y="254" font-size="9.8" fill="#64748b">Typical forecast</text>
+<text x="570" y="274" font-size="10" font-weight="600" fill="#475569">VAC = BAC - EAC</text>
+<text x="724" y="274" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">-$45,714</text>
+<text x="570" y="286" font-size="9.8" fill="#64748b">Projected overrun</text>
+<text x="570" y="306" font-size="10" font-weight="600" fill="#475569">TCPI (to BAC)</text>
+<text x="724" y="306" text-anchor="end" font-size="11" font-weight="700" fill="#2563eb">1.08</text>
+<text x="570" y="318" font-size="9.8" fill="#64748b">Efficiency needed</text>
+<rect x="24" y="388" width="712" height="26" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="42" y1="401" x2="66" y2="401" stroke="#2563eb" stroke-width="3"/><text x="72" y="405" class="xs">PV (Planned Value)</text>
+<line x1="196" y1="401" x2="220" y2="401" stroke="#16a34a" stroke-width="3"/><text x="226" y="405" class="xs">EV (Earned Value)</text>
+<line x1="348" y1="401" x2="372" y2="401" stroke="#dc2626" stroke-width="3"/><text x="378" y="405" class="xs">AC (Actual Cost)</text>
+<line x1="494" y1="401" x2="518" y2="401" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3"/><text x="524" y="405" class="xs">EAC Forecast (BAC / CPI)</text>
+</svg>

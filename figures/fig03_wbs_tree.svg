@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="415" viewBox="0 0 760 415" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+      .sm { font-size: 10.5px; fill: #475569; }
+      .xs { font-size: 10px; fill: #64748b; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+
+  </defs>
+  <rect width="760" height="415" fill="#ffffff" rx="8"/>
+<text x="24" y="28" class="title">Work Breakdown Structure (WBS) — Project Beacon (Deliverable-Oriented, 100% Rule)</text>
+<text x="24" y="45" class="sm">Notice: every box is a concrete noun / deliverable (not a verb list), and child boxes sum to 100% of their parent.</text>
+<rect x="240" y="60" width="280" height="44" rx="7" fill="#0f172a"/>
+<text x="380" y="79" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1.0 Project Beacon Program</text>
+<text x="380" y="95" text-anchor="middle" font-size="10.5" fill="#cbd5e1">Total Cost Baseline (BAC): $480,000</text>
+<line x1="380" y1="104" x2="380" y2="124" stroke="#475569" stroke-width="1.8"/>
+<line x1="105" y1="124" x2="655" y2="124" stroke="#475569" stroke-width="1.8"/>
+<line x1="107.0" y1="124" x2="107.0" y2="142" stroke="#475569" stroke-width="1.8"/>
+<rect x="24" y="142" width="166" height="56" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="24" y="142" width="166" height="22" rx="6" fill="#2563eb"/>
+<text x="107.0" y="157" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1.1 Governance</text>
+<text x="107.0" y="176" text-anchor="middle" class="xs">Program Overhead</text>
+<text x="107.0" y="191" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563eb">Shared in A/B/C</text>
+<line x1="38" y1="198" x2="38" y2="334" stroke="#cbd5e1" stroke-width="1.6"/>
+<line x1="38" y1="232" x2="50" y2="232" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="50" y="214" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="58" y="228" font-size="10" font-weight="700" fill="#2563eb">1.1.1</text>
+<text x="58" y="243" font-size="10.5" font-weight="600" fill="#0f172a">Program Charter</text>
+<line x1="38" y1="280" x2="50" y2="280" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="50" y="262" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="58" y="276" font-size="10" font-weight="700" fill="#2563eb">1.1.2</text>
+<text x="58" y="291" font-size="10.5" font-weight="600" fill="#0f172a">RAID &amp; Change Log</text>
+<line x1="38" y1="328" x2="50" y2="328" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="50" y="310" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="58" y="324" font-size="10" font-weight="700" fill="#2563eb">1.1.3</text>
+<text x="58" y="339" font-size="10.5" font-weight="600" fill="#0f172a">Closure Report</text>
+<line x1="289.0" y1="124" x2="289.0" y2="142" stroke="#475569" stroke-width="1.8"/>
+<rect x="206" y="142" width="166" height="56" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<rect x="206" y="142" width="166" height="22" rx="6" fill="#16a34a"/>
+<text x="289.0" y="157" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1.2 Cloud Catalog (A)</text>
+<text x="289.0" y="176" text-anchor="middle" class="xs">Agile Software Track</text>
+<text x="289.0" y="191" text-anchor="middle" font-size="10.5" font-weight="700" fill="#16a34a">$210,000</text>
+<line x1="220" y1="198" x2="220" y2="334" stroke="#cbd5e1" stroke-width="1.6"/>
+<line x1="220" y1="232" x2="232" y2="232" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="232" y="214" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="240" y="228" font-size="10" font-weight="700" fill="#16a34a">1.2.1</text>
+<text x="240" y="243" font-size="10.5" font-weight="600" fill="#0f172a">Migrated Cloud DB</text>
+<line x1="220" y1="280" x2="232" y2="280" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="232" y="262" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="240" y="276" font-size="10" font-weight="700" fill="#16a34a">1.2.2</text>
+<text x="240" y="291" font-size="10.5" font-weight="600" fill="#0f172a">Web &amp; Mobile App</text>
+<line x1="220" y1="328" x2="232" y2="328" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="232" y="310" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="240" y="324" font-size="10" font-weight="700" fill="#16a34a">1.2.3</text>
+<text x="240" y="339" font-size="10.5" font-weight="600" fill="#0f172a">Kiosk Checkout API</text>
+<line x1="471.0" y1="124" x2="471.0" y2="142" stroke="#475569" stroke-width="1.8"/>
+<rect x="388" y="142" width="166" height="56" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+<rect x="388" y="142" width="166" height="22" rx="6" fill="#d97706"/>
+<text x="471.0" y="157" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1.3 Hardware Refresh (B)</text>
+<text x="471.0" y="176" text-anchor="middle" class="xs">Predictive Track</text>
+<text x="471.0" y="191" text-anchor="middle" font-size="10.5" font-weight="700" fill="#d97706">$180,000</text>
+<line x1="402" y1="198" x2="402" y2="334" stroke="#cbd5e1" stroke-width="1.6"/>
+<line x1="402" y1="232" x2="414" y2="232" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="414" y="214" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="422" y="228" font-size="10" font-weight="700" fill="#d97706">1.3.1</text>
+<text x="422" y="243" font-size="10.5" font-weight="600" fill="#0f172a">Site Survey &amp; Cabling</text>
+<line x1="402" y1="280" x2="414" y2="280" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="414" y="262" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="422" y="276" font-size="10" font-weight="700" fill="#d97706">1.3.2</text>
+<text x="422" y="291" font-size="10.5" font-weight="600" fill="#0f172a">16 Self-Check Kiosks</text>
+<line x1="402" y1="328" x2="414" y2="328" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="414" y="310" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="422" y="324" font-size="10" font-weight="700" fill="#d97706">1.3.3</text>
+<text x="422" y="339" font-size="10.5" font-weight="600" fill="#0f172a">Wi-Fi 7 Cutover</text>
+<line x1="653.0" y1="124" x2="653.0" y2="142" stroke="#475569" stroke-width="1.8"/>
+<rect x="570" y="142" width="166" height="56" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<rect x="570" y="142" width="166" height="22" rx="6" fill="#dc2626"/>
+<text x="653.0" y="157" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1.4 Staff &amp; Launch (C)</text>
+<text x="653.0" y="176" text-anchor="middle" class="xs">Hybrid Adoption Track</text>
+<text x="653.0" y="191" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">$90,000</text>
+<line x1="584" y1="198" x2="584" y2="334" stroke="#cbd5e1" stroke-width="1.6"/>
+<line x1="584" y1="232" x2="596" y2="232" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="596" y="214" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="604" y="228" font-size="10" font-weight="700" fill="#dc2626">1.4.1</text>
+<text x="604" y="243" font-size="10.5" font-weight="600" fill="#0f172a">SOPs &amp; Training Guides</text>
+<line x1="584" y1="280" x2="596" y2="280" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="596" y="262" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="604" y="276" font-size="10" font-weight="700" fill="#dc2626">1.4.2</text>
+<text x="604" y="291" font-size="10.5" font-weight="600" fill="#0f172a">4-Branch Pilot Sign-Off</text>
+<line x1="584" y1="328" x2="596" y2="328" stroke="#cbd5e1" stroke-width="1.6"/>
+<rect x="596" y="310" width="140" height="36" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="604" y="324" font-size="10" font-weight="700" fill="#dc2626">1.4.3</text>
+<text x="604" y="339" font-size="10.5" font-weight="600" fill="#0f172a">Public Launch Event</text>
+<rect x="24" y="366" width="712" height="36" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="380" y="381" text-anchor="middle" class="sm"><tspan font-weight="700">The 100% Rule:</tspan> Every deliverable in the approved scope appears in the WBS, and nothing outside scope sneaks in.</text>
+<text x="380" y="396" text-anchor="middle" class="xs">Lowest boxes (1.x.y) are Work Packages—small enough to estimate cost &amp; schedule reliably and assign one clear owner.</text>
+</svg>

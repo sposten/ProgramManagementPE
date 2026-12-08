@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+      .sm { font-size: 10.5px; fill: #475569; }
+      .xs { font-size: 10px; fill: #64748b; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+
+  </defs>
+  <rect width="760" height="420" fill="#ffffff" rx="8"/>
+<text x="24" y="28" class="title">2026 PMP Exam Blueprint (Effective July 9, 2026) &amp; 10-Week Study Roadmap</text>
+<text x="24" y="45" class="sm">Aligned with PMBOK Guide 8th Edition &amp; 2026 ECO: 180 questions (170 scored + 10 pretest) &#183; 240 minutes &#183; Two 10-min breaks.</text>
+<rect x="24" y="62" width="235.0" height="46" rx="6" fill="#2563eb"/>
+<text x="141.5" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">PEOPLE — 33%</text>
+<text x="141.5" y="98" text-anchor="middle" font-size="10" fill="#dbeafe">Teams, conflict, servant leadership</text>
+<rect x="261.0" y="62" width="287.9" height="46" rx="6" fill="#16a34a"/>
+<text x="404.9" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">PROCESS — 41%</text>
+<text x="404.9" y="98" text-anchor="middle" font-size="10" fill="#dcfce7">Predictive, Agile, Hybrid, EVM, risk &amp; change</text>
+<rect x="552.9" y="62" width="183.1" height="46" rx="6" fill="#d97706"/>
+<text x="644.4" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">BUSINESS ENV — 26%</text>
+<text x="644.4" y="98" text-anchor="middle" font-size="10" fill="#fef3c7">Strategy, value, governance, AI</text>
+<rect x="24" y="124" width="346" height="86" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="38" y="144" font-size="11.5" font-weight="700" fill="#2563eb">Track 1: 4-Year University Degree</text>
+<text x="38" y="163" class="sm">&#8226; <tspan font-weight="700">36 months</tspan> leading/directing projects</text>
+<text x="38" y="180" class="sm">&#8226; <tspan font-weight="700">35 contact hours</tspan> PM education (or active CAPM)</text>
+<text x="38" y="197" class="xs">Non-overlapping months; check pmi.org for rolling window</text>
+<rect x="390" y="124" width="346" height="86" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="404" y="144" font-size="11.5" font-weight="700" fill="#16a34a">Track 2: High School / Associate&#39;s Degree</text>
+<text x="404" y="163" class="sm">&#8226; <tspan font-weight="700">60 months</tspan> leading/directing projects</text>
+<text x="404" y="180" class="sm">&#8226; <tspan font-weight="700">35 contact hours</tspan> PM education (or active CAPM)</text>
+<text x="404" y="197" class="xs">Not there yet? Start with CAPM (zero experience needed!)</text>
+<text x="24" y="228" font-size="12.5" font-weight="700" fill="#0f172a">Your 10-Week Study Roadmap (8–10 Hours / Week)</text>
+<rect x="24" y="242" width="166" height="122" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="24" y="242" width="166" height="28" rx="7" fill="#2563eb"/>
+<text x="107.0" y="260" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">Weeks 1–3</text>
+<text x="107.0" y="288" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Foundation &amp; 35 Hours</text>
+<text x="36" y="310" font-size="10.2" fill="#475569">&#8226; Complete 35-hr course</text>
+<text x="36" y="328" font-size="10.2" fill="#475569">&#8226; Read PMBOK 8 &amp; Agile</text>
+<text x="36" y="346" font-size="10.2" fill="#475569">&#8226; Submit PMP application</text>
+<line x1="190" y1="302" x2="204" y2="302" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="206" y="242" width="166" height="122" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<rect x="206" y="242" width="166" height="28" rx="7" fill="#16a34a"/>
+<text x="289.0" y="260" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">Weeks 4–6</text>
+<text x="289.0" y="288" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Domains &amp; Formulas</text>
+<text x="218" y="310" font-size="10.2" fill="#475569">&#8226; Drill People/Process/Biz</text>
+<text x="218" y="328" font-size="10.2" fill="#475569">&#8226; Master CPM, PERT, EVM</text>
+<text x="218" y="346" font-size="10.2" fill="#475569">&#8226; Daily 30-Q domain sets</text>
+<line x1="372" y1="302" x2="386" y2="302" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="388" y="242" width="166" height="122" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<rect x="388" y="242" width="166" height="28" rx="7" fill="#d97706"/>
+<text x="471.0" y="260" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">Weeks 7–9</text>
+<text x="471.0" y="288" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Full 180-Q Mocks</text>
+<text x="400" y="310" font-size="10.2" fill="#475569">&#8226; 3–4 timed 4-hr mocks</text>
+<text x="400" y="328" font-size="10.2" fill="#475569">&#8226; Log every missed Q</text>
+<text x="400" y="346" font-size="10.2" fill="#475569">&#8226; Target 75%+ consistently</text>
+<line x1="554" y1="302" x2="568" y2="302" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="570" y="242" width="166" height="122" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="570" y="242" width="166" height="28" rx="7" fill="#dc2626"/>
+<text x="653.0" y="260" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">Week 10</text>
+<text x="653.0" y="288" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Mindset &amp; Exam Day</text>
+<text x="582" y="310" font-size="10.2" fill="#475569">&#8226; Review error notebook</text>
+<text x="582" y="328" font-size="10.2" fill="#475569">&#8226; Rest 24h before exam</text>
+<text x="582" y="346" font-size="10.2" fill="#475569">&#8226; Pass &amp; earn 60 PDUs/3y</text>
+<rect x="24" y="382" width="712" height="26" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="380" y="399" text-anchor="middle" class="xs">PMI, PMP, CAPM, PgMP &amp; PMBOK are registered marks of the Project Management Institute. Always verify current exam fees &amp; rules at pmi.org.</text>
+</svg>
